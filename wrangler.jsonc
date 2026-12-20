@@ -4,5 +4,12 @@
   "main": "src/worker.js",
   "compatibility_date": "2026-12-20",
   "workers_dev": true,
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "vufc-db",
+      "database_id": "bc4cca84-6f72-45ab-94ff-291b03263f2f"
+    }
+  ],
   "observability": { "enabled": true, "traces": { "enabled": true } }
 }
